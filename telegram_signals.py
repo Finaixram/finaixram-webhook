@@ -1,6 +1,6 @@
 import os, sys, json, datetime, urllib.request, urllib.parse
 
-BOT_TOKEN        = "8798747663:AAERtT14sv1oS8msRHVlGgky4fZpfOBydFM"
+BOT_TOKEN        = os.getenv("TELEGRAM_BOT_TOKEN", "")   # set on the host, never in code (key cleanup Dec 19)
 RAM_CHAT_ID      = "1332778697"
 FREE_CHANNEL_ID  = os.getenv("FREE_CHANNEL_ID",  "-1004428117809")
 PREMIUM_GROUP_ID = os.getenv("PREMIUM_GROUP_ID", "-1003515649075")
