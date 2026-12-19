@@ -6,6 +6,8 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: python razorpay_webhook.py
     envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
       - key: WEBHOOK_SECRET
         sync: false
       - key: FREE_CHANNEL_ID
